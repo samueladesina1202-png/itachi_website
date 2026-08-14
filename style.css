@@ -1,0 +1,241 @@
+h1{color: chocolate;
+   text-align: center;
+   border: 3px;
+   border-color: burlywood;
+
+}
+.collect{
+    background-image: url(kk.jpeg);
+}
+.get{
+    background-image: url(WhatsApp\ Image\ 2025-12-25\ at\ 12.53.33\ PM.jpeg);
+   
+}
+.cap{
+    color: red;
+    width: 1400px;
+    height: 600px;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px 30px;
+
+    color: #d6d6d6;
+    background: linear-gradient(
+        135deg,
+        rgba(10, 10, 10, 0.95),
+        rgba(35, 5, 10, 0.95)
+    );
+
+    border-left: 4px solid #8b0000;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.5);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.7),
+        0 0 15px rgba(139, 0, 0, 0.15);
+
+    position: relative;
+    overflow: hidden;
+}
+.itachi-text {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px 30px;
+
+    color: #d6d6d6;
+    background: linear-gradient(
+        135deg,
+        rgba(10, 10, 10, 0.95),
+        rgba(35, 5, 10, 0.95)
+    );
+
+    border-left: 4px solid #8b0000;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.5);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.7),
+        0 0 15px rgba(139, 0, 0, 0.15);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Sharingan-style glow */
+.itachi-text::before {
+    content: "写";
+    position: absolute;
+
+    right: 20px;
+    top: 5px;
+
+    font-size: 90px;
+    color: rgba(139, 0, 0, 0.08);
+
+    transform: rotate(-10deg);
+    pointer-events: none;
+}
+
+/* Red line underneath */
+.itachi-text::after {
+    content: "";
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 35%;
+    height: 2px;
+
+    background: #8b0000;
+    box-shadow: 0 0 10px #8b0000;
+}
+
+
+nav{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            height: 75px;
+            background: linear-gradient(90deg, #050505, #160000, #050505);
+            border-bottom: 1px solid #8b0000;
+            box-shadow: 0 0 25px rgba(180, 0, 0, 0.35);
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 50px;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: white;
+            text-decoration: none;
+
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        /* SHARINGAN */
+        .sharingan {
+            width: 42px;
+            height: 42px;
+
+            border-radius: 50%;
+            background: #b00000;
+
+            border: 3px solid #ff1a1a;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: black;
+            font-size: 25px;
+
+            box-shadow:
+                0 0 10px #ff0000,
+                0 0 25px rgba(255, 0, 0, 0.5);
+        }
+
+        /* LINKS */
+        .nav-links {
+            display: flex;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            position: relative;
+
+            color: #d6d6d6;
+            text-decoration: none;
+
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+
+            padding: 10px 0;
+
+            transition: 0.3s;
+        }
+
+        /* RED LINE UNDER LINK */
+        .nav-links a::after {
+            content: "";
+
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+
+            width: 0;
+            height: 2px;
+
+            background: #ff1616;
+
+            transform: translateX(-50%);
+            transition: 0.3s;
+
+            box-shadow: 0 0 10px red;
+        }
+
+        /* HOVER */
+        .nav-links a:hover {
+            color: #ff1a1a;
+
+            text-shadow:
+                0 0 5px red,
+                0 0 15px red;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 0 20px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .sharingan {
+                width: 35px;
+                height: 35px;
+                font-size: 20px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+        }
